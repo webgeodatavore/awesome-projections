@@ -92,6 +92,7 @@ If you don't have a Github account, you can also make feedback using a freely ed
 * [Map projections demos](https://www.jasondavies.com/maps/) covering interrupted maps, butterfly maps, retroazimuthal projections and other projections related contents. Demos based on D3, by Jason Davies.
 * [Comparing Map Projections](https://bl.ocks.org/syntagmatic/ba569633d51ebec6ec6e)
 * [Personal World Map](http://www.personalworldmap.org/), change the center of the map and display the center on a globe approximated.
+* [Five-Zone Projection](https://yantingshen01.github.io/five-zone-projection/?lang=en) lets you rotate a world map with both poles in view and compare rounded and rectangular outlines. [Method and distortion samples](https://github.com/yantingshen01/five-zone-projection/blob/main/docs/method.md).
 
 ## Projections images illustrations
 
